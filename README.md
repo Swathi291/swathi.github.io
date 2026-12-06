@@ -4,5 +4,3 @@ Portfolio site for Swathi Mutyala, Visual &amp; Narrative Designer.
 [Resume]( https://swathi291.github.io/swathi.github.io/)
 
 [Trip_Dashboard](https://swathi291.github.io/swathi.github.io/Interactive_page.html)
-
-[Sadhana_violinApp](
